@@ -2,7 +2,7 @@
 <style>.a{animation:g .6s ease-out backwards}@keyframes g{from{opacity:0}}@media (prefers-reduced-motion:reduce){.a{animation:none}}</style>
 <rect width="830" height="104" rx="6" fill="#0d1117"/>
 <text x="31" y="26" fill="#9198a1" font-size="14">merged into</text>
-<text x="799" y="26" fill="#9198a1" font-size="14" text-anchor="end">and 14 more</text>
+<text x="799" y="26" fill="#9198a1" font-size="14" text-anchor="end">and 17 more</text>
 <defs>
 <clipPath id="c0"><rect x="31.0" y="46" width="42" height="42" rx="10"/></clipPath>
 <clipPath id="c1"><rect x="97.0" y="46" width="42" height="42" rx="10"/></clipPath>
