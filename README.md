@@ -4,14 +4,14 @@
 
 <a href="https://github.com/search?q=is%3Apr+author%3AknQzx+is%3Amerged+is%3Apublic+-user%3AknQzx+-org%3ALayerPay-org+-repo%3Aromka-best%2Fmindfusion-ai-backend+-repo%3Aramen526%2Fpumprank2+-repo%3Asetta1a%2Fpredlozhka+-repo%3Amenovikov%2Fyandex-disk-to-s3-backuper+-repo%3ASwfuse%2Fdevops-interview+-repo%3Awyankx%2Fcheto&type=pullrequests"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <img alt="89 pull requests merged upstream: crashes 12, access and secrets 15, reliability 13, wrong data 27, tooling 22" src="./hero-light.svg" width="100%">
+  <img alt="90 pull requests merged upstream: crashes 12, access and secrets 15, reliability 13, wrong data 28, tooling 22" src="./hero-light.svg" width="100%">
 </picture></a>
 
 i read other people's infrastructure code and fix the bugs that crash it, leak data or let the wrong people in. 29 of these went to dynatrace's open source repos, the rest to clickhouse, kubernetes, google, microsoft and others
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./strip-dark.svg">
-  <img alt="merged into dynatrace, clickhouse, kubernetes, google, microsoft, apple, aws, nvidia, proton, sentry, stripe, ethereum and 17 more" src="./strip-light.svg" width="100%">
+  <img alt="merged into dynatrace, clickhouse, kubernetes, google, microsoft, apple, aws, nvidia, proton, sentry, stripe, ethereum and 18 more" src="./strip-light.svg" width="100%">
 </picture>
 
 a few of them:
@@ -24,7 +24,7 @@ a few of them:
 </p>
 
 <details>
-<summary>all 89, by type</summary>
+<summary>all 90, by type</summary>
 <br>
 
 **crashes** (12)
@@ -76,8 +76,9 @@ a few of them:
 - [aws/aws-sdk-pandas#3294](https://github.com/aws/aws-sdk-pandas/pull/3294) fix(iceberg): too many open partitions by sorting inserts
 - [anza-xyz/agave#11760](https://github.com/anza-xyz/agave/pull/11760) fix toctou in program statistics merge_from
 
-**wrong data** (27)
+**wrong data** (28)
 
+- [vshn/appcat#729](https://github.com/vshn/appcat/pull/729) Fix pinImageTag warning short-circuiting webhook validation
 - [ClickHouse/clickhouse-connect#1228](https://github.com/ClickHouse/clickhouse-connect/pull/1228) Keep raw binary query parameters inside their heredoc
 - [LuthienResearch/luthien-proxy#828](https://github.com/LuthienResearch/luthien-proxy/pull/828) fix: compare SQLite history time bounds in time order
 - [ga4gh/vrs-python#642](https://github.com/ga4gh/vrs-python/pull/642) fix: detect intronic RNA (r.) variants in is_intronic
