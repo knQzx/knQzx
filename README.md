@@ -4,7 +4,7 @@
 
 <a href="https://github.com/search?q=is%3Apr+author%3AknQzx+is%3Amerged+is%3Apublic+-user%3AknQzx+-org%3ALayerPay-org+-repo%3Aromka-best%2Fmindfusion-ai-backend+-repo%3Aramen526%2Fpumprank2+-repo%3Asetta1a%2Fpredlozhka+-repo%3Amenovikov%2Fyandex-disk-to-s3-backuper+-repo%3ASwfuse%2Fdevops-interview+-repo%3Awyankx%2Fcheto&type=pullrequests"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <img alt="90 pull requests merged upstream: crashes 12, access and secrets 15, reliability 13, wrong data 28, tooling 22" src="./hero-light.svg" width="100%">
+  <img alt="91 pull requests merged upstream: crashes 12, access and secrets 16, reliability 13, wrong data 28, tooling 22" src="./hero-light.svg" width="100%">
 </picture></a>
 
 i read other people's infrastructure code and fix the bugs that crash it, leak data or let the wrong people in. 29 of these went to dynatrace's open source repos, the rest to clickhouse, kubernetes, google, microsoft and others
@@ -24,7 +24,7 @@ a few of them:
 </p>
 
 <details>
-<summary>all 90, by type</summary>
+<summary>all 91, by type</summary>
 <br>
 
 **crashes** (12)
@@ -42,8 +42,9 @@ a few of them:
 - [NVIDIA/NeMo-Agent-Toolkit#2135](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2135) fix(core): guard bare generic type args in recursive_componentref_discovery
 - [dynatrace-oss/terraform-provider-dynatrace#1183](https://github.com/dynatrace-oss/terraform-provider-dynatrace/pull/1183) fix: avoid panic parsing array-shaped REST error bodies
 
-**access & secrets** (15)
+**access & secrets** (16)
 
+- [vshn/appcat#730](https://github.com/vshn/appcat/pull/730) Keep the existing pg secret and add an org check for the nextcloud netpol
 - [dynatrace-oss/koney#80](https://github.com/dynatrace-oss/koney/pull/80) fix: derive the fingerprint from the webhook token
 - [LuthienResearch/luthien-proxy#830](https://github.com/LuthienResearch/luthien-proxy/pull/830) fix: add missing forwarding headers to the localhost-bypass denylist
 - [LuthienResearch/luthien-proxy#829](https://github.com/LuthienResearch/luthien-proxy/pull/829) fix: only forward allowlisted endpoints through the /v1 passthrough
